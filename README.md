@@ -1,5 +1,9 @@
 # AI Agent Host
 
+<p align="center">
+  <a href="https://www.amazon.com/dp/B0HRSG9GK3"><img src="banner/ai-agent-banner.png" alt="How to Build Your Own AI Agent with Claude Code — the book of the AI Agent Host, Lab and Farm" width="100%"></a>
+</p>
+<p align="center">The book of the AI Agent Host, Lab and Farm · <a href="https://www.amazon.com/dp/B0HRSG9GK3">Get it on Kindle</a></p>
 
 The AI Agent Host is a module-based environment designed to facilitate rapid experimentation and testing. It includes a docker-compose configuration with QuestDB, Grafana, Code-Server and Nginx. The AI Agent Host provides a seamless interface for managing and querying data, visualizing results, and coding in real-time.
 
